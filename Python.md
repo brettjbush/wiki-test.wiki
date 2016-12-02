@@ -5,4 +5,4 @@ Here is some sample code:
 
 `print "Hello World!"`
 
-There you go! :snake:
+There you go!
