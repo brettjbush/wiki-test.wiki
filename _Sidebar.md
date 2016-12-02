@@ -1,5 +1,5 @@
 # Custom Sidebar
-While the navbar above this is nice, users can still get lost. Here is a custom sidebar that can provide more concise navigation. 
+While the "Pages" navbar above this is nice, users can still get lost. Here is a custom sidebar that can provide more concise navigation. 
 ## Index
 * [Home](https://github.com/brettjbush/wiki-test/wiki/Home)
 * [Quick Start](https://github.com/brettjbush/wiki-test/wiki/Quick-Start)
