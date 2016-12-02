@@ -8,4 +8,4 @@ Here's a neat tip, use pip!
 
 `pip install requests`
 
-That's all there is to see here. If you want a rundown of some languages, check the sidebar. Thanks!
+That's all there is to see here. If you want a rundown of some languages, check the sidebar. Thanks! :octocat:
