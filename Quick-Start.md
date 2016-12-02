@@ -1,4 +1,4 @@
-# Quick Start
+# Let's get started
 You found the quick start page! This is where I will go over some things. Here are some cool libraries you might need one day.
 * [Requests (Python)](http://www.python-requests.org/en/master/)
 * [Devise (Ruby on Rails)](https://github.com/plataformatec/devise)
